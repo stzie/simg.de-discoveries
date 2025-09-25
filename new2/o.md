@@ -18,7 +18,7 @@ catalog.
     (O200.0a)                |  7 42 39.7 | +21 04 02 | 199.0072 | +20.3643 | 183.8 | 120.0 |   173 | K1b, O201.5a | 2024-06-28 | Part of O200.0 only visible in H-alpha and [SII]
     (O200.0b)                |  7 50 53.0 | +12 31 23 | 208.1575 | +18.7661 | 181.1 | 43.90 |   175 | O201.5b      | 2025-05-22 | Very faint OIII filament that appear to belong to O200.0
     O205.0                   |  7 55 18.1 | +16 14 54 | 204.9999 | +21.2606 | 309.9 | 99.86 |   167 | K1c, O204.0  | 2024-06-28 | Filaments that might belong to Monogem Ring and emit at all three wavelengths
-    O026.2                   |  7 28 43.4 | +13 20 51 | 205.0103 | +14.2130 | 30.23 | 20.46 |   133 |              | 2025-05-22 | Faint halo of the bright center structure O026.2a.
+    O026.2                   | 19 43 26.8 | -13 44 51 |  26.1920 | -17.6296 | 47.03 |       |       |              | 2025-05-22 | Faint halo of the bright center structure O026.2a.        
     (O026.2a)                | 19 43 26.9 | -13 44 47 |  26.1932 | -17.6294 | 8.204 |       |       |              | 2025-05-22 | Filled OIII ring. Very faint in H-alpha.
     O027.9                   | 19 50 45.2 | -12 46 00 |  27.9095 | -18.8392 | 311.6 | 77.23 |    83 |              | 2025-05-22 | OIII filament. Ends are also visible in H-alpha. Probably not related to O026.1.
     O043.0                   | 19 31 33.2 |  +6 07 50 |  43.0091 |  -6.0504 | 15.59 | 7.777 |   153 |              | 2025-05-22 | Faint OIII region also visible in H-alpha
