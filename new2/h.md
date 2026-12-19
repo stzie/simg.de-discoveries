@@ -1,4 +1,4 @@
-# Uncataloged HII regions
+# Uncataloged H-alpha-bright regions
 
 Objects in this list were first detected in H-alpha images. It turned out
 that many of these objects also emit in other emission lines. 
@@ -87,7 +87,7 @@ catalog.
     H167.1                    |  5 59 23.0 | +45 20 07 | 167.0968 | +10.5697 | 5.672 |       |       |      | 2024-10-25 |
     H174.6                    |  5 44 55.5 | +35 08 20 | 174.6262 |  +3.1058 | 40.00 |       |       | C1   | 2022-10-19 | 
     (HD 38131)                |  5 45 05.5 | +35 09 47 | 174.6231 |  +3.1475 |       |       |       |      |            | Possible ionization source of H174.6. Distance according to Gaia EDR3: 1700 pc.
-    H174.7                    |  6 39 13.0 | +40 38 13 | 174.6502 | +15.1277 | 51.28 |       |       |      | 2024-10-24 | Bright in [OIII]. SIMBAD report several white dwarfs and white dwarf candidates in that region. None of them is in the center.
+    H174.7                    |  6 39 13.0 | +40 38 13 | 174.6502 | +15.1277 | 51.28 |       |       |      | 2024-10-24 | Known as Alves 2, but not listed in SIMBAD or in reference catalogs. SIMBAD report several white dwarfs and white dwarf candidates in that region. None of them is in the center.
     H176.0                    |  4 21 50.4 | +19 46 28 | 176.0113 | -20.7570 | 11.54 |       |       | C7   | 2022-10-19 | 
     H176.4                    |  4 18 10.5 | +18 32 07 | 176.4072 | -22.2231 | 8.852 | 6.776 |   140 |      | 2024-10-27 | Also visible in [OIII]
     H178.1                    |  5 44 03.4 | +30 56 20 | 178.1154 |  +0.7574 | 4.313 |       |       |      | 2024-10-27 | May be ionized by HD 38017A/B
